@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local employee data
+data/*.json
+
+# Generated reports
+exports/*.csv
