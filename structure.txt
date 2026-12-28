@@ -1,0 +1,30 @@
+1. Features
+- Add and manage employees.
+- Create morning, evening, and night shifts.
+- Assign employees to shifts.
+- Prevent overlapping shifts for the same employee.
+- Prevent duplicate employee assignments.
+- Record attendance: Present, Absent, or Late.
+- View daily and employee-wise schedules.
+- Generate shift summaries.
+- Export schedules and attendance to CSV.
+
+2. Project structure
+Employee_Shift_Scheduling/
+│
+├── data/
+│   ├── employees.json
+│   ├── shifts.json
+│   └── assignments.json
+│
+├── services/
+│   ├── __init__.py
+│   ├── storage.py
+│   └── scheduler.py
+│
+├── exports/
+│
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
